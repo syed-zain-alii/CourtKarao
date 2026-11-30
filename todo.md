@@ -1,70 +1,21 @@
-# CourtKarao TODO
+# Project TODO - CourtKarao
 
-- [x] Initialize project structure and design tokens
-- [x] Database schema setup (users, venues, courts, bookings, tournaments, verification_queue, wallet_transactions)
-- [x] Backend tRPC routers for users, venues, bookings, tournaments, wallet, and admin verification
-- [x] Landing page with hero, featured courts showcase, category filters, and role-based CTAs
-- [x] Authentication & Role selection flow (Player vs Owner) with Guest Mode support
-- [x] Player App: Dashboard, Court Search & Filters, Detail page with interactive Map
-- [x] Booking Modal: Slot selection, pricing summary, QR Code ticket generation
-- [x] Split Payment via WhatsApp integration
-- [x] Player Wallet & Transaction history
-- [x] Owner App: Dashboard with revenue stats, booking overview, manual walk-in booking
-- [x] Court & Time Slot Management for Owners
-- [x] Owner Verification Queue & Admin review panel
-- [x] Automated Notification System (in-app alerts / reminders)
-- [x] Unit tests with Vitest and final verification
-- [x] Users tRPC router with profile read-update procedures
-- [x] Court detail page with interactive map and directions
-- [x] Wallet transaction history and top-up flow implementation
-- [x] Dynamic owner KPI calculations from actual booking data
-- [x] Owner court & time-slot CRUD management
-- [x] Document upload and review for owner verification queue
-- [x] Automated booking reminders and real-time owner notifications
-- [x] Configure real Supabase client library (`src/lib/supabase/client.ts`)
-- [x] Add Google OAuth button and Supabase auth login/signup integration
-- [x] Ensure non-guest login uses real Supabase credentials while guest mode remains isolated
-- [x] Build responsive floating sidebar with hamburger toggle button for mobile and web
-- [x] Update schema and routers for 20% advance payment split (Admin vs Owner)
-- [x] Add JazzCash, EasyPaisa, and Bank Account payment gateway options
-- [x] Implement real-time owner notifications upon 20% advance booking
-- [x] Build AI-assisted dynamic tournament bracket scoring system with owner input and AI validation
-- [x] Fix Supabase password sign-in error handling and fallback mock session for demo/local testing
-- [x] Fix Google OAuth 403 redirect error by providing correct window.location.origin redirect URL
-- [x] Check isGuest flag in Player and Owner apps to load empty state for real authenticated users and demo data only for guests
-- [x] Filter out seeded mock venues for real authenticated users in PlayerApp so only true owner-created venues are displayed
-- [x] Clear mock/seeded venues and bookings from seed logic so live production database starts clean and empty
-- [x] Isolate OwnerApp mock data strictly to guest mode so real authenticated owners see a clean empty dashboard
-- [x] Purge fallback mock data arrays in OwnerApp.tsx so non-guest owners see zero bookings and empty queues
-- [x] Conditionally clear mock data in OwnerApp tournaments, revenue ledger, and venue settings tabs for real authenticated owners
-- [x] Add multi-court and venue photo upload feature for venue owners to add pictures and court identifiers (Court 1, Court 2, etc.)
-- [x] Remove mock data default values from OwnerApp venue settings inputs for real authenticated owners
-- [x] Add Create Tournament Bracket button and modal in OwnerApp tournaments tab for venue owners to create custom tournaments
-- [x] Implement tournament creation modal with custom team names, sports, and prize pools
-- [x] Implement player tournament viewing and one-click join functionality
-- [x] Implement 5km radius location proximity sorting for courts and tournaments
-- [x] Implement amenity and feature filter buttons (washrooms, cafeteria, floodlights, parking, etc.)
-- [x] Implement database table and tRPC procedures for persistent tournaments shared between Owner and Player dashboards
-- [x] Implement player payment screenshot upload and owner verification workflow to unlock QR passes
-- [x] Implement real-time notifications for players and owners on bookings and tournaments
-- [x] Fix Google OAuth callback token exchange and session storage
-- [x] Fix walk-in booking creation and venue settings persistence in backend tRPC routers
-- [x] Implement direct Google OAuth bypass simulation for instant login without 403 errors
-- [x] Fix controlled vs uncontrolled input props in OwnerApp.tsx settings tab
-- [x] Fix venue creation and settings persistence in backend tRPC router and OwnerApp.tsx mutation
-- [x] Fix CourtDetail React hook-order crash on venue routes
-- [x] Add 3–8 focused homepage meta keywords
-- [x] Add a 50–160 character homepage meta description
-- [x] Replace the simulated owner scanner with automatic live-camera QR detection
-- [x] Validate scanned passes against the authenticated owner's venue bookings
-- [x] Atomically expire a QR pass after its first successful scan and reject reuse
-- [x] Show clear camera, success, expired, invalid, and permission-denied scanner states
-- [x] Add venue owner payout fields (Bank IBAN, JazzCash, EasyPaisa, Raast ID) to database schema and backend routers
-- [x] Implement owner payout settings tab with professional inputs and revenue CSV export
-- [x] Update player booking modal to dynamically display venue owner bank/mobile payment details
-- [x] Scrub all emojis across the application for professional polish
-- [x] Add English / Urdu language toggle and push notification center
-- [x] Polish tournament bracket creation modal with custom teams, sport, and prize pool inputs
-- [x] Implement push notification center and bell badge in owner and player dashboards
-- [x] Integrate automated WhatsApp Cloud API booking confirmations
-- [x] Add weekly and monthly time-slot utilization charts for venue owners
+- [x] Define database schema for courts, bookings, split payments, notifications, and reviews (`drizzle/schema.ts`)
+- [x] Run drizzle migration and apply SQL via `webdev_execute_sql`
+- [x] Implement tRPC backend routers for venues (filtering by Karachi areas & sports), bookings (with split cost calculation & platform fee math), QR generation, and notifications
+- [x] Build global navigation and layout with Deep Dark Mode theme (`#08090a`), Electric Lime accents (`#CCFF00`), Space Grotesk & Inter typography
+- [x] Create Landing Page with hero section, Karachi area filters (DHA, Clifton, Gulshan, PECHS, North Nazimabad), and featured courts
+- [x] Implement Guest Mode with instant local state & demo toggle so users can explore without logging in
+- [x] Build Player Dashboard, Search & Filter, Court Detail with Google Map preview, and 3-step Booking Flow (Slot picker, Split payment with pre-filled WhatsApp link, QR pass success)
+- [x] Build Player Wallet & Bookings history with QR pass modal
+- [x] Build Owner Dashboard with KPI cards (Revenue, Occupancy, Bookings, Pending), verification queue, walk-in modal, and venue settings
+- [x] Build Admin & Monetization Math Panel (platform commission 5% + Rs. 150, monthly revenue summary, per-court earnings)
+- [x] Add automated notification simulations & alerts for 24h/1h before slot and owner instant notifications
+- [x] Write Vitest unit tests for booking logic and monetization math
+- [x] Verify UI and create checkpoint
+- [x] Implement Real Supabase Auth (Email/Password & Google)
+- [x] Implement Owner Wallet and Financial Ledger
+- [x] Implement Tournament System with backend persistence
+- [x] Wire up Profile and Venue Settings to database
+- [x] Add Manual Walk-in persistence for owners
+- [x] Polish QR Pass with Lime styling and verification badge
