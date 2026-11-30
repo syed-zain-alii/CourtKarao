@@ -1,0 +1,27 @@
+# Kilorules — CourtSync PK
+
+## Tech
+- Next.js 14, Tailwind, shadcn/ui, lucide-react, framer-motion.
+
+## Theme
+- Marketing: Dark mode.
+- Player: Dark mode.
+- Owner: Dark mode.
+- Admin: Light mode.
+
+## Colors
+- Background: bg-[#08090a]
+- Cards: bg-[#111314]
+- Borders: border-white/[0.06]
+- Primary Accent: #CCFF00 (Electric Lime)
+- Secondary: #00f0ff (Cyan)
+
+## Typography
+- Headings: 'Space Grotesk'
+- Body: 'Inter'
+
+## Rules
+- NO AI SLOP.
+- NO generic purple/blue gradients.
+- NO emojis in UI.
+- Use lucide-react icons.
